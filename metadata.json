@@ -1,0 +1,6 @@
+{
+  "name": "دقیقه — دستیار هوشمند جلسات هسته بیمه",
+  "description": "اپلیکیشن دسکتاپ ضبط، پیاده‌سازی دقیق فارسی، استخراج تسک‌ها با تشخیص گوینده و ثبت تاییدشده در جیرا برای تیم‌های توسعه هسته بیمه.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
